@@ -1,0 +1,79 @@
+2026-03-26 05:59:47,099 - config - INFO - ============================================================
+2026-03-26 05:59:47,100 - config - INFO - Qwen Server 配置
+2026-03-26 05:59:47,100 - config - INFO - ============================================================
+2026-03-26 05:59:47,100 - config - INFO - API: http://0.0.0.0:8000
+2026-03-26 05:59:47,100 - config - INFO - 模型目录: /home/user/.openclaw/workspace/qwen-server/models
+2026-03-26 05:59:47,100 - config - INFO - SSD 缓存: /home/user/.openclaw/workspace/qwen-server/cache/kv_cache
+2026-03-26 05:59:47,100 - config - INFO - 上下文长度: 4096
+2026-03-26 05:59:47,100 - config - INFO - 线程数: 4
+2026-03-26 05:59:47,101 - config - INFO - 最大加载模型: 2
+2026-03-26 05:59:47,101 - config - INFO - 内存限制: 5.0 GB
+2026-03-26 05:59:47,101 - config - INFO - ============================================================
+2026-03-26 05:59:47,101 - __main__ - INFO - 启动 Qwen Server...
+INFO:     Started server process [22811]
+INFO:     Waiting for application startup.
+2026-03-26 05:59:47,210 - __main__ - INFO - Qwen Server 启动中...
+2026-03-26 05:59:47,210 - model_manager - INFO - ModelManager 初始化
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46694 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47186 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47668 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48150 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48632 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49114 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49598 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50086 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50566 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51054 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52038 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52538 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53028 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53528 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54020 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54502 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54982 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55466 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55956 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56440 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56928 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57414 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57910 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58408 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58900 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59406 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59900 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60400 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60888 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33142 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33632 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34118 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34612 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35592 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36090 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36578 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37066 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37562 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38054 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38556 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39048 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39530 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40022 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40508 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41004 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41490 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41982 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42466 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42942 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43420 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43906 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44402 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44892 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45388 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45880 - "GET /admin/models HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22811]

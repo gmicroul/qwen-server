@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>调试模型选择</title>
+    <style>
+        body { font-family: monospace; padding: 20px; }
+        select { padding: 10px; font-size: 16px; }
+        #status { margin-top: 20px; padding: 10px; background: #f5f5f5; }
+        #debug { margin-top: 20px; padding: 10px; background: #fff3cd; }
+    </style>
+</head>
+<body>
+    <h1>调试模型选择</h1>
+
+    <select id="model-select">
+        <option>加载中...</option>
+    </select>
+
+    <div id="status"></div>
+    <div id="debug"></div>
+
+    <script>
+        const select = document.getElementById('model-select');
+        const statusDiv = document.getElementById('status');
+        const debugDiv = document.getElementById('debug');
+
+        async function loadModels() {
+            try {
+                const res = await fetch('/v1/models');
+                const data = await res.json();
+
+                debugDiv.innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+
+                const availableModels = data.data;
+
+                select.innerHTML = availableModels.map(m =>
+                    `<option value="${m.id}" ${m.loaded ? '' : ''}>${m.id} ${m.loaded ? '✅' : ''}</option>`
+                ).join('');
+
+                const loadedCount = availableModels.filter(m => m.loaded).length;
+                statusDiv.textContent = `${availableModels.length} 个模型可用 (${loadedCount} 个已加载)`;
+
+                // 调试：显示当前选择
+                debugDiv.innerHTML += `<p>当前选择: ${select.value}</p>`;
+                debugDiv.innerHTML += `<p>选择的索引: ${select.selectedIndex}</p>`;
+
+                // 监听选择变化
+                select.addEventListener('change', () => {
+                    debugDiv.innerHTML += `<p>选择已更改: ${select.value}</p>`;
+                });
+
+            } catch (e) {
+                debugDiv.innerHTML = `<p>错误: ${e.message}</p>`;
+            }
+        }
+
+        loadModels();
+    </script>
+</body>
+</html>
